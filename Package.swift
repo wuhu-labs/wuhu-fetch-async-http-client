@@ -18,9 +18,8 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/wuhu-labs/wuhu-fetch", branch: "main"),
-    .package(url: "https://github.com/swift-server/async-http-client.git", from: "1.32.1"),
+    .package(url: "https://github.com/swift-server/async-http-client.git", exact: "1.30.3"),
     .package(url: "https://github.com/apple/swift-nio.git", from: "2.81.0"),
-    .package(url: "https://github.com/apple/swift-configuration.git", exact: "1.1.0"),
   ],
   targets: [
     .target(
